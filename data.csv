@@ -1,0 +1,11 @@
+doctor_id,visits,last_month_prescriptions,region,marketing_exposure,prescribed
+1,10,5,Urban,High,1
+2,3,0,Rural,Low,0
+3,7,3,Urban,Medium,1
+4,2,0,Rural,Low,0
+5,12,8,Urban,High,1
+6,4,1,SemiUrban,Medium,0
+7,8,4,Urban,High,1
+8,1,0,Rural,Low,0
+9,9,6,Urban,High,1
+10,3,1,SemiUrban,Medium,0
